@@ -1,13 +1,9 @@
-# Hangman-Turtle
+# Hangman (Turtle Graphics)
 
-Python script: `Hangman Turtle.py`
+Hangman game built with Python Turtle graphics.
 
 ## Overview
-
-_Add a short description of what this script does._
+A visual version of Hangman that uses the Turtle graphics library to draw the hangman figure and game state on screen.
 
 ## Run it
-
-```
 python "Hangman Turtle.py"
-```
