@@ -1,9 +1,9 @@
 # Hangman (Turtle Graphics)
 
-Hangman game built with Python Turtle graphics.
-
-## Overview
-A visual version of Hangman that uses the Turtle graphics library to draw the hangman figure and game state on screen.
+The graphics side of my Hangman project. It uses Python's Turtle library to draw the gallows and the hangman figure, piece by piece.
 
 ## Run it
+
+```bash
 python "Hangman Turtle.py"
+```
